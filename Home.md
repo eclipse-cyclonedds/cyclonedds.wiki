@@ -1,3 +1,3 @@
 Welcome to the Eclipse Cyclone DDS wiki!
 
-Except for the [Roadmap](https://github.com/eclipse-cyclonedds/cyclonedds/wiki/Roadmap), it's still rather empty.
+The development plan can be found in the [Roadmap](https://github.com/eclipse-cyclonedds/cyclonedds/wiki/Roadmap).
